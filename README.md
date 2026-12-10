@@ -5,7 +5,7 @@ A fast-paced, team-based four operations math competition designed as an install
 ## 🌐 Live Demo & Mobile App Install
 
 Play directly in your browser or install it onto your phone's home screen:  
-👉 **[Play Quick Math Arena Live](https://github.io)**
+👉 **[Play Quick Math Arena Live](https://urazkaan.github.io/Math_Competition/)**
 
 > **📲 How to Install on Mobile:** Open the live link on Chrome (Android) or Safari (iOS) and tap **"Install"** in the top bar (or *"Add to Home Screen"* in browser settings) to use it as a standalone offline app.
 
