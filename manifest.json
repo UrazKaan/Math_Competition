@@ -1,0 +1,18 @@
+{
+  "name": "Quick Math Arena — Four Operations Math Competition",
+  "short_name": "Math Arena",
+  "description": "Fast-paced, team-based four operations math competition with a random 1-10s timer.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#120624",
+  "theme_color": "#120624",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
