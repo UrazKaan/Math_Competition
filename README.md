@@ -38,7 +38,7 @@ Play directly in your browser or install it onto your phone's home screen:
 1. Upload `index.html`, `manifest.json`, `icon.svg`, and `sw.js` to the root of your repository.
 2. Navigate to **Settings > Pages**.
 3. Under **Source**, select the `main` branch and `/ (root)` folder, then click **Save**.
-4. Visit `https://github.io` to play and install!
+4. Visit `https://urazkaan.github.io/Math_Competition/` to play and install!
 
 ## 📝 License
 
