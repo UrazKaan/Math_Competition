@@ -1,51 +1,44 @@
-# Math_Competition
-A game in which you compete against robots using mathematical operations
+# 🧮 Quick Math Arena — Four Operations Math Competition (PWA)
 
- # 🧮 Four Operations Math Competition
+A fast-paced, team-based four operations math competition designed as an installable **Progressive Web App (PWA)** with a mobile-first game-show interface.
 
-A fast-paced, team-based web math competition game that tests speed, focus, and arithmetic skills.
+## 🌐 Live Demo & Mobile App Install
+
+Play directly in your browser or install it onto your phone's home screen:  
+👉 **[Play Quick Math Arena Live](https://github.io)**
+
+> **📲 How to Install on Mobile:** Open the live link on Chrome (Android) or Safari (iOS) and tap **"Install"** in the top bar (or *"Add to Home Screen"* in browser settings) to use it as a standalone offline app.
 
 ## 🎮 Game Rules & Mechanics
 
 * **Random Questions:** Each round generates two random numbers and a random arithmetic operation (`+`, `-`, `×`, `÷`).
-* **Dynamic Timer:** Players get a randomly assigned countdown between **1 and 10 seconds** to answer each question.
-* **Round & Set System:** 
-  * Winning **5 rounds** earns a team **1 set**.
-  * The match is played as a **best-of-3 sets** series (first team to win 2 sets wins the game).
+* **Dynamic Spin Timer:** Before each question locks in, the slots spin for a random **1 to 10 seconds**.
+* **Absolute Value Scoring:** Points awarded equal the absolute value of the result (negative results add their positive value).
+* **Round & Set System:**
+  * Up to **5 rounds** are played per set; the higher-scoring team earns **1 Set Point**.
+  * First team to reach **3 Set Points** wins the match.
 
-## ✨ Features
+## 📱 Features & Project Structure
 
-* Playable directly in the browser with zero installation required
-* Completely randomized numbers, operations, and time limits
-* Team-based competitive score and set tracking
+* **Installable PWA & Offline Support:** Powered by `manifest.json`, custom vector `icon.svg`, and `sw.js` service worker caching.
+* **Mobile-First UX:** Sticky bottom thumb dock, bottom-sheet match summary, safe-area support, and toggleable haptic vibration feedback.
+* **Dual Backend Option:**
+  * `index.html` — Static PWA edition ready for **GitHub Pages**.
+  * `quiz_competition.php` — Optional **PHP Edition** with server-side `$_SESSION` match history tracking.
 
 ## 🛠️ Built With
 
-* **HTML5**
-* **CSS3**
-* **JavaScript**
+* **HTML5 & CSS3** (Responsive Mobile-First UI, Safe-Area Insets)
+* **Vanilla JavaScript** (Game Engine, Service Worker, Web Vibration API)
+* **PWA Standards** (Web App Manifest & Offline Cache)
+* **PHP 8+** (Optional server-side match history)
 
-## 🚀 Getting Started
+## 🚀 Deployment on GitHub Pages
 
-To run the project locally on your machine:
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com
-   ```
-2. Navigate to the project directory:
-   ```bash
-   cd your-repo-name
-   ```
-3. Open `index.html` in your preferred web browser.
-
-## 🌐 Live Demo
-
-Play the game directly in your browser: [Insert Live Demo Link Here]
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to open an *Issue* or submit a *Pull Request* to improve the game.
+1. Upload `index.html`, `manifest.json`, `icon.svg`, and `sw.js` to the root of your repository.
+2. Navigate to **Settings > Pages**.
+3. Under **Source**, select the `main` branch and `/ (root)` folder, then click **Save**.
+4. Visit `https://github.io` to play and install!
 
 ## 📝 License
 
